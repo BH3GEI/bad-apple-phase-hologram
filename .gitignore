@@ -1,0 +1,7 @@
+*.mp4
+*.npz
+*.npy
+*.png
+*.jsonl
+__pycache__/
+frames/

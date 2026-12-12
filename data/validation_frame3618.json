@@ -1,0 +1,40 @@
+{
+ "amp_std_exact": 0.0,
+ "amp_dev_float64_max": 2.220446049250313e-16,
+ "phase_levels_used": 256,
+ "parseval_rel_err": 0.0,
+ "open_area": 0.2998046875,
+ "energy_ratio_masked_parseval": 0.29980468750000006,
+ "energy_ratio_masked_in_window": 0.29937857389450073,
+ "eta_signal_window": 0.6942180395126343,
+ "r_single_subhologram": 0.5596433281898499,
+ "r_full_K8": 0.8846653699874878,
+ "r_30pct_K8": 0.8345393538475037,
+ "speckle_contrast_full": 0.2655351459980011,
+ "speckle_contrast_30pct": 0.33121711015701294,
+ "thirds": [
+  {
+   "r_full": 0.7404587864875793,
+   "r_30": 0.6576846837997437
+  },
+  {
+   "r_full": 0.9268268346786499,
+   "r_30": 0.8928197622299194
+  },
+  {
+   "r_full": 0.8823216557502747,
+   "r_30": 0.8304405808448792
+  }
+ ],
+ "asm_grid": "8192^2, pitch 3.74 um, window 30.6 mm, z=f=200 mm, band limit 1.44e+05 1/m (Nyquist 1.34e+05)",
+ "asm_vs_fft_r": 0.7387610673904419,
+ "asm_vs_fft_r_fullres": 0.5328461527824402,
+ "asm_vs_fft_r_center128": 0.9942078590393066,
+ "asm_vs_fft_r_center128_flipxy": -0.008730052970349789,
+ "asm_vs_fft_r_center512": 0.9963279962539673,
+ "asm_vs_fft_r_center512_flipxy": -0.09555302560329437,
+ "asm_vs_fft_r_center2048": 0.9769276976585388,
+ "asm_vs_fft_r_center2048_flipxy": -0.12985903024673462,
+ "asm_vs_fft_r_bin16": 0.9873262047767639,
+ "asm_energy_window_ratio": 0.9966686964035034
+}
