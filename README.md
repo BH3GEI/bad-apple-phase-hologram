@@ -55,7 +55,7 @@ export BA_FRAMES=/path/to/frames/s_%04d.png   # 原版影绘剪影，664x498，�
 export HOLO_FONT_FILE=/path/to/PingFang.ttc  # 含中文的 TTC 字体（render.py 使用其中 index 7 与 11）
 export HOLO_THREADS=4
 # 渲染帧 [START, END)，--demo 为局部帧号区间（可写多组），区间内 0.5 s 内滑入 70% 挡板、保持后撤出
-python render.py 2190 4380 B.mp4 --demo 540 690
+python render.py 2190 4380 B.mp4 --demo 660 810
 # 校验图：--save 保存的子全息图 npz + 帧号
 python render.py 3393 3843 spike.mp4 --demo 150 300 --save 3618
 python proof.py holo_3618.npz 3618 proof.jpg validation.json
